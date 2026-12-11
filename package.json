@@ -7,7 +7,7 @@
     "start": "node server.js",
     "test": "node --test"
   },
-  "author": "Rohit <rohit@shopledger.invalid>",
+  "author": "Jyoti",
   "license": "ISC",
   "dependencies": {
     "body-parser": "^1.19.0",
